@@ -26,7 +26,7 @@ brew install ffmpeg python git
 ### 2. Clonar o projeto
 
 ```bash
-git clone https://github.com/inematds/inemavox2.git
+git clone https://github.com/linnoff88-dev/arckhe-vox2.git
 cd inemavox2
 ```
 
