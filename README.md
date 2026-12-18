@@ -1,5 +1,5 @@
 # inemaVOX 2
-[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vox2/)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vox2/guia/)
 
 
 Suite de IA para videos: dublagem automatica, transcricao, corte de clips e download.
